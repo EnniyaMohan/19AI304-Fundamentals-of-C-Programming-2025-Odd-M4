@@ -41,7 +41,11 @@
 ### Step 14: 
   Stop
 # Program:
+<img width="1048" height="820" alt="WhatsApp Image 2026-12-20 at 10 42 30 PM" src="https://github.com/user-attachments/assets/4ca03140-aa84-478f-81ff-78ba53f174f8" />
+
 # Output:
+<img width="1048" height="820" alt="WhatsApp Image 2026-12-20 at 10 42 30 PM" src="https://github.com/user-attachments/assets/9523f7b1-d819-48e2-9b7a-c5aff5ff2a05" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -89,7 +93,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 13: 
   Stop
 # Program:
+<img width="1110" height="870" alt="WhatsApp Image 2026-12-20 at 10 42 34 PM" src="https://github.com/user-attachments/assets/37781d47-871f-4b4f-9932-e267e0146eca" />
+
 # Output:
+<img width="1110" height="870" alt="WhatsApp Image 2026-12-20 at 10 42 34 PM" src="https://github.com/user-attachments/assets/a8308c69-8e97-40cf-8ca5-b29573c97868" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -137,7 +145,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 11: 
  Stop
 # Program:
+<img width="1412" height="837" alt="WhatsApp Image 2026-12-20 at 10 42 29 PM" src="https://github.com/user-attachments/assets/95858612-39c9-481e-8761-f8bd8e2563d3" />
+
 # Output:
+<img width="1412" height="837" alt="WhatsApp Image 2026-12-20 at 10 42 29 PM" src="https://github.com/user-attachments/assets/7dc8a928-48be-4f8d-8e7d-4f1571589a49" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -185,7 +197,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 7: 
   Stop
 # Program:
+<img width="1406" height="862" alt="WhatsApp Image 2026-12-20 at 10 42 37 PM" src="https://github.com/user-attachments/assets/fbf45cfd-600e-4f09-b503-6b297264fc15" />
+
 # Output:
+<img width="1406" height="862" alt="WhatsApp Image 2026-12-20 at 10 42 37 PM" src="https://github.com/user-attachments/assets/6fe4b878-f143-41a3-9c1b-9da5abe7ca8a" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -220,7 +236,11 @@ To build a C program to convert a string as described above, using a user-define
 ### Step 6: 
  Stop
 # Program:
+<img width="1496" height="788" alt="WhatsApp Image 2026-12-20 at 10 42 35 PM" src="https://github.com/user-attachments/assets/0f6bea0c-fb5d-407d-b9c0-df7ce4d21d58" />
+
 # Output:
+<img width="1496" height="788" alt="WhatsApp Image 2026-12-20 at 10 42 35 PM" src="https://github.com/user-attachments/assets/30e66c71-2e8e-4887-8e83-f0a64c25cbaa" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
